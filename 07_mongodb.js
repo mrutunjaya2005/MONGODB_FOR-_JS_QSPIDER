@@ -49,7 +49,7 @@ let print = () =>{
         console.log(arr[i])
     }
 
-}
+ }
 
 print();*/
 
@@ -58,8 +58,8 @@ print();*/
     // statemeent block
 })*/
 
-let arr = [10,20,30]
-arr.map()
+// let arr = [10,20,30]
+// arr.map()
 // filter
 /*Filter()
       
